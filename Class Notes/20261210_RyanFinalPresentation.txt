@@ -1,0 +1,43 @@
+CNET 5051 Final Presentation 10 Dec 2026
+
+Ryan -- Detecting depression among social media users
+
+1. While the assertion that social media and mental health are linked is common, current state of evidence is considered quite weak. 
+	- Mostly correlational or simple cross-cutting analysis
+2. Background
+	- Depression is on the rise in the US population
+	- Social media blamed in popular discourse
+	Q: can adults in the US qualify for disability benefits based on depression?
+	- Policy
+		- Despite the research gap, countries like Australia and the UK are banning social media for under 16s
+
+3. Data and method
+	- 1 gb of Reddit data
+		- key network structure statistics take O(V+E)
+	- Aug 2011
+	Q: is the blowup in recent volume sharply hinged around LLM availability?
+	- Sampled from direct replies and a 1 wave snowball
+	- Depression labeling: logistic regression classification
+
+4. Analyzing the statistical differences of the depressed users
+	- Clustering:
+		- Assumption, depressed are more socially isolated than non-depressed
+		- Depressed users much more likely to be 0 clustering
+	- Degree:
+		- Depressed users statistically significant lower degree
+	- k-core:
+		Q: are the zero k-core users just the isolated nodes?
+	- Degree Assortativity:
+		-Depression quite minor impacts
+
+5. Addressing counterarguments
+	- Different subreddit preferences:
+		- Most appear to be taken up at similar shares by depressed vs non-depressed users
+		Q: any mental health or depression focused subreddits captured? Or certain specific subreddits that might be associated due to topic (adultery, cancer, layoffs etc)
+	- OLS regression on subreddit choice or activity level
+
+6. Limitations and future work
+	- Sampling methodology introduces huge variation
+	- Network structure has rules-introduced topology limitations
+	- Depressed users may often read but not reply
+	- No controlling for age of account vs incidence of depression
